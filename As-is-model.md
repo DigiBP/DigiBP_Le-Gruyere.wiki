@@ -1,1 +1,4 @@
-asdf
+The following section describes the as-is model for our case. 
+
+The process starts with a request from a potential customer for a health injury. Therefore the customer has to hand in several documents to responsible customer assistant of the agency. The customer agent then checks if the application is complete or not. In case the application does not fulfill the requirements he requests the missing data from the customer. In the other case the customer assistant hands in the documents to the decision expert who decides if the customer will be accepted. After he calculate the premium payable. Then the customer assistant checks the decision of the decision expert again a create an offer for the customer. Afterwards the customer assistant sends the offer to the customer. If after 14 day (validation time for the offer) the offer is not returned from the customer this process ends and goes on in the sales process.
+The offer is returned the customer assistant checks the document again in terms of completeness and correctness. If the check is successful the customer assistant sends a confirmation with the insurance policy to the customer.
