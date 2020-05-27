@@ -8,3 +8,4 @@ DigiBP Versicherung AG is one of the last family-owned insurances and Switzerlan
 
 ## Identified challenges
 
+The different steps undertaken by the management have resulted in the identification of developments points. The main 
