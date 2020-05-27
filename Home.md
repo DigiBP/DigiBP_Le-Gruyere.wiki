@@ -15,5 +15,5 @@ The different steps undertaken by the management have resulted in the identifica
 
 ## Action Plan
 
-
+The company has decided to focus on the process of onboarding a new client and try to bring improvements to it. As such, the current as-is process is going to be looked and to identify which points could be ameliorate. 
 
