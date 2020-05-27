@@ -10,4 +10,10 @@ DigiBP Versicherung AG is one of the last family-owned insurances and Switzerlan
 
 The different steps undertaken by the management have resulted in the identification of developments points. The main conclusions are the following: 
 
-DigiBP Versicherung AG has an old-fashioned image due to the lack of technology 
+1. DigiBP Versicherung AG has an old-fashioned brand image, due to the lack of use of technology in its customer facing processes. 
+2. Several internal inefficiencies were identified. Indeed, similarly to the customer facing activities, the internal processes are lacking digitalisation and automation which creates bottlenecks and high reliance on user tasks.
+
+## Action Plan
+
+
+
